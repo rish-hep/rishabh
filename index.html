@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Physics Graduate Portfolio</title>
+    <title>Rishabh</title>
 
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -643,8 +643,8 @@
             container.innerHTML = html;
             lucide.createIcons();
 
-            // Process any LaTeX math with MathJax
-            if (window.MathJax) {
+            // Process any LaTeX math with MathJax if fully loaded
+            if (window.MathJax && window.MathJax.typesetPromise) {
                 window.MathJax.typesetPromise([container]).catch((err) => console.warn('MathJax processing failed:', err));
             }
         }

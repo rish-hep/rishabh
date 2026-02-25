@@ -1,32 +1,7 @@
 [
   {
     "url": "images/gallery1.jpg",
-    "caption": "Detector Endcap Installation",
+    "caption": "with the STAR",
     "color": "bg-stone-200"
-  },
-  {
-    "url": "images/gallery2.jpg",
-    "caption": "ISO 5 Clean Room",
-    "color": "bg-stone-300"
-  },
-  {
-    "url": "images/gallery1.jpg",
-    "caption": "Control Room Dashboard",
-    "color": "bg-stone-200"
-  },
-  {
-    "url": "images/gallery1.jpg",
-    "caption": "CERN Meyrin Campus",
-    "color": "bg-stone-300"
-  },
-  {
-    "url": "images/gallery1.jpg",
-    "caption": "Beamline Schematics v2",
-    "color": "bg-stone-200"
-  },
-  {
-    "url": "images/gallery1.jpg",
-    "caption": "Collaboration Meeting 2023",
-    "color": "bg-stone-300"
   }
 ]
