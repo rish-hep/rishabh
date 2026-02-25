@@ -1,0 +1,96 @@
+[
+  {
+    "title": "Azimuthal anisotropy measurement of light (anti-)nuclei in Au+Au collisions at √sNN = 54.4 GeV",
+    "authors": "Chitrasen Jena, Rishabh Sharma",
+    "journal": "STAR Internal Note",
+    "year": "2026",
+    "type": "experimental",
+    "link": "https://drupal.star.bnl.gov/STAR/LnFlow54p4"
+  },
+  {
+    "title": "Precision Measurements of Light Nuclei Production in Au + Au Collisions at √sNN = 7.7–27 GeV",
+    "authors": "Sibaram Behera, Daniel Cebra, Liubing Chen, Matthew Harasty, Norbert Herrmann, Chitrasen Jena, Yixuan Jin, Yue Hang Leung, Hui Liu, Xiaofeng Luo, Rishabh Sharma, Dingwei Zhang",
+    "journal": "STAR Internal Note",
+    "year": "2026",
+    "type": "experimental",
+    "link": "https://drupal.star.bnl.gov/STAR/blog/yxjin/Precision-Measurements-Light-Nuclei-Production-Au-Au-Collisions-sqrtsNN-77-27-GeV"
+  },
+  {
+    "title": "Exploring the properties of the Hadronic Phase in Heavy-Ion Collisions at RHIC Energies via Partial Chemical Equilibrium",
+    "authors": "Rishabh Sharma, Chitrasen Jena, Volodymyr Vovchenko",
+    "journal": "arXiv:2601.20065",
+    "year": "2026",
+    "type": "article",
+    "link": "https://doi.org/10.48550/arXiv.2601.20065"
+  },
+  {
+    "title": "Production of light nuclei in Au+Au collisions at STAR",
+    "authors": "Rishabh Sharma (for the STAR Collaboration)",
+    "journal": "J.Subatomic Part.Cosmol. 4 (2025) 100215",
+    "year": "2025",
+    "type": "conference",
+    "conference": "ICPAQGP 2023",
+    "link": "https://doi.org/10.1016/j.jspc.2025.100215"
+  },
+  {
+    "title": "Production of light nuclei in heavy-ion collisions using Hadron Resonance Gas model",
+    "authors": "Rishabh Sharma, Mamta Baliarsingh, Sabita Das, Chitrasen Jena",
+    "journal": "J.Subatomic Part.Cosmol. 4 (2025) 100145",
+    "year": "2025",
+    "type": "conference",
+    "conference": "ATHIC 2025",
+    "link": "https://doi.org/10.1016/j.jspc.2025.100145"
+  },
+  {
+    "title": "Flavour-dependent chemical freeze-out of light nuclei in relativistic heavy-ion collisions",
+    "authors": "Rishabh Sharma, Fernando Antonio Flor, Sibaram Behera, Chitrasen Jena, Helen Caines",
+    "journal": "Eur.Phys.J.C 85 (2025) 9, 1084",
+    "year": "2025",
+    "type": "article",
+    "link": "https://doi.org/10.1140/epjc/s10052-025-14800-y"
+  },
+  {
+    "title": "Elliptic Flow of Light Nuclei in Au+Au Collisions at \\(\\textstyle{\\sqrt{s_{NN}}}\\) = 14.6, 19.6, 27, and 54.4 GeV Using the STAR Detector",
+    "authors": "Rishabh Sharma (for the STAR Collaboration)",
+    "journal": "Springer Proc.Phys. 304 (2024) 153-157",
+    "year": "2024",
+    "type": "conference",
+    "conference": "DAE-BRNS HEP 2022",
+    "link": "https://doi.org/10.1007/978-981-97-0289-3_32"
+  },
+  {
+    "title": "System size dependence of thermodynamic variables at kinetic freeze-out in high-energy collisions using the Tsallis distribution",
+    "authors": "Rishabh Sharma, Krishan Gopal, Sharang Rav Sharma, Chitrasen Jena",
+    "journal": "arXiv:2401.13629",
+    "year": "2024",
+    "type": "article",
+    "link": "https://inspirehep.net/literature/2751006"
+  },
+  {
+    "title": "Elliptic and triangular flow of light nuclei in Au+Au collisions in the BES-II energies using the STAR detector",
+    "authors": "Rishabh Sharma (for the STAR Collaboration)",
+    "journal": "EPJ Web Conf. 296 (2024) 05012",
+    "year": "2023",
+    "type": "conference",
+    "conference": "Quark Matter 2023",
+    "link": "https://doi.org/10.1051/epjconf/202429605012"
+  },
+  {
+    "title": "Elliptic flow of light nuclei in Au+Au collisions at STAR",
+    "authors": "Rishabh Sharma (for the STAR Collaboration)",
+    "journal": "DAE Symp.Nucl.Phys. 66 (2023) 920-921",
+    "year": "2023",
+    "type": "conference",
+    "conference": "DAE-BRNS Nucl. Phys. Symp. 2022",
+    "link": "https://inspirehep.net/literature/2632412"
+  },
+  {
+    "title": "Collective flow of light nuclei and hyper-nuclei in Au+Au collisions at \\(\\textstyle{\\sqrt{s_{NN}}}\\) = 3, 14.6, 19.6, 27, and 54.4 GeV using the STAR detector",
+    "authors": "Rishabh Sharma (for the STAR Collaboration)",
+    "journal": "EPJ Web Conf. 276 (2023) 04006",
+    "year": "2023",
+    "type": "conference",
+    "conference": "SQM 2022",
+    "link": "https://doi.org/10.1051/epjconf/202327604006"
+  }
+]

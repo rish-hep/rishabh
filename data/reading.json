@@ -1,0 +1,31 @@
+[
+  {
+    "title": "Mapping the phases of quantum chromodynamics with beam energy scan",
+    "reference": "A. Bzdak et al., Phys.Rep. 855 (2020) 1-87",
+    "link": "https://doi.org/10.1016/j.physrep.2020.01.005",
+    "tags": [
+      "QCD",
+      "Review",
+      "BES"
+    ]
+  },
+  {
+    "title": "Review of Particle Physics (Particle Data Group)",
+    "reference": "R.L. Workman et al. (PDG), Prog.Theor.Exp.Phys. 2022, 083C01 (2022)",
+    "link": "https://pdg.lbl.gov/",
+    "tags": [
+      "Reference",
+      "PDG"
+    ]
+  },
+  {
+    "title": "Machine learning in high energy physics",
+    "reference": "D. Guest et al., Ann.Rev.Nucl.Part.Sci. 68 (2018) 161-187",
+    "link": "https://doi.org/10.1146/annurev-nucl-101917-020952",
+    "tags": [
+      "ML",
+      "HEP",
+      "Review"
+    ]
+  }
+]

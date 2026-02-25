@@ -1,0 +1,53 @@
+{
+  "name": "Rishabh Sharma",
+  "role": "PhD Candidate, HEP",
+  "institution": "Indian Institute of Science Education and Research (IISER) Tirupati",
+  "email": "rish.hep@gmail.com",
+  "bio": "I am an experimental physicist specializing in heavy-ion collisions phenomenology and collider physics. My current doctoral research focuses on light nuclei production in heavy-ion collisions at RHIC-STAR.",
+  "skills": {
+    "Analysis & Simulation": [
+      "ROOT",
+      "Mathematica",
+      "Pythia8",
+      "AMPT",
+      "SMASH",
+      "BeAGLE",
+      "eSTARLIGHT",
+      "GRANIITTI",
+      "Geant4"
+    ],
+    "Programming": [
+      "C++",
+      "Python",
+      "Linux/Bash"
+    ],
+    "Documentation": [
+      "Markdown",
+      "Jupyter Notebook",
+      "LaTeX",
+      "Git"
+    ],
+    "Machine Learning": [
+      "TensorFlow",
+      "PyTorch"
+    ],
+    "Hardware": [
+      "NIM electronics",
+      "CAEN digitizers",
+      "HV power supplies",
+      "Detector Readout",
+      "DAQ workflow"
+    ]
+  },
+  "interests": [
+    "Central Exclusive Processes",
+    "QCD Phenomenology",
+    "Heavy-Ion Collisions",
+    "Elementary Particle Collisions",
+    "Detector Development",
+    "ML in HEP"
+  ],
+  "github": "https://github.com/rish-hep",
+  "twitter": "https://x.com/___rishabh_",
+  "orcid": "https://orcid.org/0000-0003-0698-7363"
+}
